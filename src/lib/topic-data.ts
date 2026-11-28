@@ -2,6 +2,7 @@ import { braincellsFacts } from '@/data/braincells';
 import { coffeeFacts } from '@/data/coffee';
 import { greekMythologyFacts } from '@/data/greek-mythology';
 import { spaceFacts } from '@/data/space';
+import { spaceMissionsFacts } from '@/data/space-missions';
 import { electricityFacts } from '@/data/electricity';
 import { miningFacts } from '@/data/mining';
 import { enginesFacts } from '@/data/engines';
@@ -69,6 +70,7 @@ export const topicData: Record<string, { facts: Fact[]; title: string; descripti
   coffee: { facts: coffeeFacts, title: 'Coffee Facts', description: topics.find(t => t.slug === 'coffee')?.description || '' },
   'greek-mythology': { facts: greekMythologyFacts, title: 'Greek Mythology Facts', description: topics.find(t => t.slug === 'greek-mythology')?.description || '' },
   space: { facts: spaceFacts, title: 'Space Facts', description: topics.find(t => t.slug === 'space')?.description || '' },
+  'space-missions': { facts: spaceMissionsFacts, title: 'Space Missions', description: topics.find(t => t.slug === 'space-missions')?.description || '' },
   electricity: { facts: electricityFacts, title: 'Electricity Facts', description: topics.find(t => t.slug === 'electricity')?.description || '' },
   mining: { facts: miningFacts, title: 'Mining Facts', description: topics.find(t => t.slug === 'mining')?.description || '' },
   engines: { facts: enginesFacts, title: 'Engines Facts', description: topics.find(t => t.slug === 'engines')?.description || '' },

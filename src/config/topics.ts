@@ -44,6 +44,14 @@ export const topics: Topic[] = [
     category: 'science',
   },
   {
+    slug: 'space-missions',
+    title: 'Space Missions',
+    description: 'Explore historic, active, and upcoming space missions, from Apollo and Cassini to Europa Clipper, Juice, and Dragonfly.',
+    emoji: '🛰️',
+    mood: 'general',
+    category: 'science',
+  },
+  {
     slug: 'electricity',
     title: 'Electricity Facts',
     description: 'Shocking facts about electricity, lightning, energy, and how electrical power works.',

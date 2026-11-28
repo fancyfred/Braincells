@@ -29,6 +29,7 @@ const topicNames: Record<string, string> = {
   coffee: 'Coffee',
   'greek-mythology': 'Greek Mythology',
   space: 'Space',
+  'space-missions': 'Space Missions',
   electricity: 'Electricity',
   mining: 'Mining',
   engines: 'Engines',
