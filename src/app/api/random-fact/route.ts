@@ -3,6 +3,7 @@ import { braincellsFacts } from '@/data/braincells';
 import { coffeeFacts } from '@/data/coffee';
 import { greekMythologyFacts } from '@/data/greek-mythology';
 import { spaceFacts } from '@/data/space';
+import { spaceMissionsFacts } from '@/data/space-missions';
 import { electricityFacts } from '@/data/electricity';
 import { miningFacts } from '@/data/mining';
 import { enginesFacts } from '@/data/engines';
@@ -74,6 +75,7 @@ const allFactsWithTopics: FactWithTopic[] = [
   ...coffeeFacts.map(f => ({ fact: f, topic: 'coffee' })),
   ...greekMythologyFacts.map(f => ({ fact: f, topic: 'greek-mythology' })),
   ...spaceFacts.map(f => ({ fact: f, topic: 'space' })),
+  ...spaceMissionsFacts.map(f => ({ fact: f, topic: 'space-missions' })),
   ...electricityFacts.map(f => ({ fact: f, topic: 'electricity' })),
   ...miningFacts.map(f => ({ fact: f, topic: 'mining' })),
   ...enginesFacts.map(f => ({ fact: f, topic: 'engines' })),
